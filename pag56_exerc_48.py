@@ -1,16 +1,32 @@
 # Faça um algoritmo que receba três números e mostre quando o número estiver na
 # situação de maior número digitado.
 
-numero_1 = float(input("Digite o primeiro número: "))
-numero_2 = float(input("Digite o segundo número: "))
-numero_3 = float(input("Digite o terceiro número: "))
+numero_1_input = input("Digite o primeiro número: ").replace(",", ".")
+# A variável numero_1 recebe um número decimal digitado pelo usuário".
+numero_1 = float(numero_1_input)
+
+numero_2_input = input("Digite o segundo número: ").replace(",", ".")
+# A variável numero_2 recebe um número decimal digitado pelo usuário".
+numero_2 = float(numero_2_input)
+
+numero_3_input = input("Digite o terceiro número: ").replace(",", ".")
+# A variável numero_3 recebe um número decimal digitado pelo usuário".
+numero_3 = float(numero_3_input)
 
 if numero_1 > numero_2 and numero_1 > numero_3:
-    print(f"O primeiro número {numero_1:.0f} é maior que o segundo {numero_2:.0f} e o terceiro {numero_3:.0f}!")
+# Se a variável numero_1 for maior que a variável numero_2 e a variável numero_1
+# também for maior que a variável numero_3.
+    print(f"O primeiro número {numero_1:.2f} é maior que o segundo {numero_2:.2f} e o terceiro {numero_3:.2f}!")
+    # Imprima na tela "O primeiro número (numero_1) é maior que o segundo (numero_2)
+    # e o terceiro (numero_3).
+elif numero_2 > numero_1 and numero_2 > numero_3: # Então se a variável numero_2
+# for maior qua a variável numero_1 e a variável numero_2 também for maior que a
+# variável numero_3.
+    print(f"O segundo número {numero_2:.2f} é maior que o primeiro {numero_1:.2f} e o terceiro {numero_3:.2f}!")
+    # Imprima na tela "O segundo número (numero_2) é maior que o primeiro
+    # (numero_1) e o terceiro (numero_3).
+else: # Senão.
+    print(f"O terceiro número {numero_3:.2f} é maior que o segundo {numero_2:.2f} e o primeiro {numero_1:.2f}!")
+    # Imprima na tela "O terceiro número (numero_3) é maior que o segundo
+    # (numero_2) e o primeiro (numero_1).
 
-elif numero_2 > numero_1 and numero_2 > numero_3:
-    print(f"O segundo número {numero_2:.0f} é maior que o primeiro {numero_1:.0f} e o terceiro {numero_3:.0f}!")
-
-else:
-    print(f"O terceiro número {numero_3:.0f} é maior que o segundo {numero_2:.0f} e o primeiro {numero_1:.0f}!")
-    

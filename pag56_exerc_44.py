@@ -3,11 +3,19 @@
 # sobre o salário-base. Pagará imposto de 7% sobre o salário, o funcionário
 # cujo salário mais a gratificação ultrapassar R$1000,00.
 
-salario = float(input("Digite o salário do funcionário: R$ "))
-salario_novo = (salario * 0.05) + salario
+salario_input = input("Digite o salário do funcionário: R$ ").replace(",", ".")
+# A variável salário recebe um valor que pode utilizar vírgula ou ponto como
+# sinal de decimal.
+salario = float(salario_input)
 
-if salario_novo >= 1000:
-    imposto = salario_novo - (salario_novo * 0.07)
+salario_novo = (salario * 0.05) + salario # A variável salario_novo recebe a
+# porcentagem mais o valor salario inicial.
+
+if salario_novo > 1000: # Se a variável salario_novo for maior ou igual a 1000.
+    imposto = salario_novo - (salario_novo * 0.07) # A variável imposto recebe
+    # variável salario_novo menos a porcentagem.
     print(f"O salário do funcionário menos imposto é R${imposto:.2f}")
+    # Imprima na tela "O salário do funcionário menos imposto é R$".
 else:
-    print(f"O salario do funcionário é R${salario_novo:.2f}")
+    print(f"O salário do funcionário é R${salario_novo:.2f}")
+    # Imprima na tela "O salário do funcionário é R$".

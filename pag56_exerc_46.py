@@ -1,15 +1,25 @@
 # Construa um algoritmo que receba dois números e mostre quando o primeiro for
 # maior e quando for igual ao segundo.
 
-numero_1 = float(input("Digite um número: "))
-numero_2 = float(input("Digite outro número: "))
+numero_1_input = input("Digite um número: ").replace(",", ".") # A variável
+# numero_1 recebe um número decimal".
+numero_1 = float(numero_1_input)
 
-if numero_1 > numero_2:
-    print(f"O primeiro número {numero_1:.0f} é maior que o segundo número {numero_2:.0f}!")
+numero_2_input = input("Digite outro número: ").replace(",", ".")
+# A variável numero_2 recebe um outro número decimal".
+numero_2 = float(numero_2_input)                      
 
-elif numero_1 == numero_2:
-    print(f"O primeiro número {numero_1:.0f} é igual ao segundo número {numero_2:.0f}!")
-
+if numero_1 > numero_2: # Se a variável numero_1 for maior que a variável
+    # numero_2".
+    print(f"O primeiro número {numero_1:.2f} é maior que o segundo número {numero_2:.2f}!")
+    # Imprimir na tela "O primeiro número (numero_1) é maior que o segundo
+    # número (numero_2)"
+   
+elif numero_1 == numero_2: # Senão a variável numero_1 for igual a variável
+    # numero_2.
+    print(f"O primeiro número {numero_1:.2f} é igual ao segundo número {numero_2:.2f}!")
+    #Imprima na tela "O primeiro número (numero_1) é igual ao segundo número
+    # (numero_2)".
 
 
 
