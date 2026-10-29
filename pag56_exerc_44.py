@@ -6,8 +6,8 @@
 salario_input = input("Digite o salário do funcionário: R$ ").replace(",", ".")
 # A variável salário recebe um valor que pode utilizar vírgula ou ponto como
 # sinal de decimal.
-salario = float(salario_input)
-
+salario = float(salario_input) # A variável salario recebe o valor da variavel
+# salario_input convertido para um número decimal.
 salario_novo = (salario * 0.05) + salario # A variável salario_novo recebe a
 # porcentagem mais o valor salario inicial.
 

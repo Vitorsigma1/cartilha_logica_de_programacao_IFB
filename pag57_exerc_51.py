@@ -7,9 +7,9 @@
 # |   "M"   |    20%   | 102040 |
 # |   "P"   |    30%   | 102050 |
 
-while True: # Enquanto verdadeiro
+while True: # Enquanto verdadeiro.
     codigo = int(input("Digite o codigo da camiseta: "))
-    # Variável codigo recebe um número inteiro do usuário
+    # Variável codigo recebe um número inteiro do usuário.
     if codigo == 102030 or codigo == 102040 or codigo == 102050:
     # Se a variável codigo for igual à 102030 ou 102040 ou 102050.
         print("Código aceito com sucesso!")# Imprimir na tela essa mensagem!
@@ -44,6 +44,7 @@ while True: # Enquanto for verdadeiro.
         print(f"O preço da camiseta tamanho M com desconto é: R${desconto:.2f}")
         # Imprima na tela "O preço da camiseta...
         break # Sai deste 'Loop'!
+    
     elif tamanho_camiseta == "P" and codigo == 102050:
     # Então se a variável tamanho_camiseta for igual a "P" e a variável codigo for
     # igual a 102050.
@@ -52,7 +53,7 @@ while True: # Enquanto for verdadeiro.
         print(f"O preço da camiseta tamanho P com desconto é: R${desconto:.2f}")
         # Imprima na tela "O preço da camiseta...
         break # Sai deste 'Loop'!
-    else: # Senão
+    else: # Senão!
         print("Erro! Esse tamanho de camiseta não corresponde ao código!")
-        # Imprima na tela "Erro! Esse tamanho de...
+        # Imprima na tela "Erro! Esse tamanho de camiseta não ...
 

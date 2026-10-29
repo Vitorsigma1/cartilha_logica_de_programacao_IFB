@@ -16,9 +16,9 @@ while True: # Enquanto for verdadeiro.
         print(f"Nome aceito com sucesso: {nome}")
         # Imprima na tela "Nome aceito com...
         break # Sai do 'Loop'!
-    else: # Então
+    else: # Então.
         print("Erro! Digite o nome correto!") # Imprima na tela "Erro! Digite
-        # o nome...
+        # o nome correto! ...
         
 salario = float(input("Digite o valor do salário do funcionário: R$").replace(',', '.'))
 # A variável salario recebe um número decimal com vírgula ou ponto que é o
@@ -27,7 +27,7 @@ salario = float(input("Digite o valor do salário do funcionário: R$").replace(
 if salario > 0 and salario <= 500: # Se a variável salário for maior que zero e
 # menor ou igual a 500.
     desconto_inss = salario * 0.03 # A variável desconto_inss recebe o valor de
-    # 3% de desconto no salário
+    # 3% de desconto no salário.
     desconto_ir = salario * 0.02 # A variável desconto_ir recebe o valor de 2% de
     #desconto no salário.
     receber = salario - (desconto_inss + desconto_ir) # A variável receber recebe o

@@ -3,23 +3,25 @@
 
 numero_1_input = input("Digite um número: ").replace(",", ".") # A variável
 # numero_1 recebe um número decimal".
-numero_1 = float(numero_1_input)
+numero_1 = float(numero_1_input) # A variável numero_1 recebe a variável
+#numero_1_input convertida para um número decimal.
 
 numero_2_input = input("Digite outro número: ").replace(",", ".")
 # A variável numero_2 recebe um outro número decimal".
-numero_2 = float(numero_2_input)                      
+numero_2 = float(numero_2_input) # A variável numero_2 recebe a vatiável
+# numero_2_input convertida para um número decimal.                      
 
 if numero_1 > numero_2: # Se a variável numero_1 for maior que a variável
     # numero_2".
     print(f"O primeiro número {numero_1:.2f} é maior que o segundo número {numero_2:.2f}!")
     # Imprimir na tela "O primeiro número (numero_1) é maior que o segundo
-    # número (numero_2)"
+    # número (numero_2)."
    
 elif numero_1 == numero_2: # Senão a variável numero_1 for igual a variável
     # numero_2.
     print(f"O primeiro número {numero_1:.2f} é igual ao segundo número {numero_2:.2f}!")
     #Imprima na tela "O primeiro número (numero_1) é igual ao segundo número
-    # (numero_2)".
+    # (numero_2)."
 
 
 

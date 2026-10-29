@@ -14,7 +14,7 @@ numero_matricula = str(input("Digite o número da matrícula do aluno: "))
 while not len(numero_matricula) <= 6: # 'Se não'(if not), achei ótimo! -
 # o 'len' força o número editado como 'string' a ter menos ou igual à seis
 # digitos!
-    print(f"Erro! O número da matrícula deve ter apenas 6 digitos!")
+    print("Erro! O número da matrícula deve ter apenas 6 digitos!")
     # Imprima na tela "Erro! O número...
     numero_matricula = str(input("Digite o número da matrícula do aluno: "))
     # A variável numero_matricula recebe um número digitado pelo usuário editado
@@ -31,7 +31,7 @@ else: # Então
         if primeira_nota > 0 and primeira_nota < 10:
         # Se a variável primeira_nota for maior que zero e também menor que dez.
             break # Sai do loop da primeira nota quando ela for inválida!
-        print(f"Erro! A nota do Aluno vai de 0 até 10!!!")
+        print("Erro! A nota do Aluno vai de 0 até 10!!!")
         # Imprima na tela "Erro! A nota do...
             
     while True: # Enquanto for verdadeiro.
@@ -44,7 +44,7 @@ else: # Então
         if segunda_nota > 0 and segunda_nota < 10:
         # Se a variável segunda_nota for maior que zero e menor que dez.
             break #Sai do loop da segunda nota quando ela for inválida!
-        print(f"Erro! A nota do Aluno vai de 0 até 10!!!")
+        print("Erro! A nota do Aluno vai de 0 até 10!!!")
         # Imprima na tela "Erro! A nota do...
                 
     media_notas = (primeira_nota + segunda_nota) / 2

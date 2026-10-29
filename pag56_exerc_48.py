@@ -3,15 +3,18 @@
 
 numero_1_input = input("Digite o primeiro número: ").replace(",", ".")
 # A variável numero_1 recebe um número decimal digitado pelo usuário".
-numero_1 = float(numero_1_input)
+numero_1 = float(numero_1_input) # A variável numero_1 recebe a variável
+# numero_1_input convertida em um número decimal.
 
 numero_2_input = input("Digite o segundo número: ").replace(",", ".")
 # A variável numero_2 recebe um número decimal digitado pelo usuário".
-numero_2 = float(numero_2_input)
+numero_2 = float(numero_2_input) # A variável numero_2 recebe a variável
+# numero_2_input convertida em um número decimal.
 
 numero_3_input = input("Digite o terceiro número: ").replace(",", ".")
 # A variável numero_3 recebe um número decimal digitado pelo usuário".
-numero_3 = float(numero_3_input)
+numero_3 = float(numero_3_input) # A variável numero_2 recebe a variável
+# numero_3_input convertida em um número decimal.
 
 if numero_1 > numero_2 and numero_1 > numero_3:
 # Se a variável numero_1 for maior que a variável numero_2 e a variável numero_1

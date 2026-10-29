@@ -6,30 +6,52 @@
 # | Média = 7,0 | "Aluno em Recuperação" |
 # | Média < 7,0 |    "Aluno Reprovado"   |
 
-matricula_aluno = str(input("Digite o número da matrícula do aluno: "))# A variável recebe o número da matrícula.
+matricula_aluno = str(input("Digite o número da matrícula do aluno: ")) 
+# A variável matricula_aluno recebe o número da matrícula do aluno como um texto.
 
-if not len(matricula_aluno) <= 6:# Se não for menor ou igual a seis digitos. (len - leitura dos digitos)
-    print("Erro! A matricula do aluno tem apenas 6 digitos!")# Imprime mensagem de erro!
-
-else:
-    while True:# Enquanto for verdadeiro.    
-        primeira_nota = float(input("Digite a primeira nota do aluno: "))# A variável recebe a primeira nota.
-        if primeira_nota > 0 and primeira_nota < 10:# Se verdadeiro, a variável ficar entre 0 e 10!
-            break# Senão for verdadeiro.
-        print("Erro! - A nota do aluno vai de 0 até 10!")# Senão imprime mensagem de erro!
-        
-    while True:
-        segunda_nota = float(input("Digite a segunda nota do aluno: "))
+while not len(matricula_aluno) <= 6: # 'Se não'(if not), o 'len' força o número editado como 'string' 
+# a ter menos ou igual à seis digitos!
+    print("Erro! O número da matrícula deve ter apenas 6 digitos!")
+    # Imprima na tela "Erro! O número da matrícula...
+    matricula_aluno = str(input("Digite o número da matrícula do aluno: "))
+    # A variável matricula_aluno recebe um número digitado pelo usuário editado como 'string'.
+else: # Então
+    while True: # Enquanto for verdadeiro.
+        primeira_nota_input = input("Digite a primeira nota do aluno: ").replace(",", ".")
+        # A variável primeira_nota recebe o valor da nota como um número decimal, digitado pelo usuário.
+        primeira_nota = float(primeira_nota_input) # A variável primeira_nota recebe a variável 
+        # primeira_nota_input convertida para um número decimal.
+        if primeira_nota > 0 and primeira_nota < 10:
+        # Se a variável primeira_nota for maior que zero e também menor que dez.
+            break # Sai do loop da primeira nota quando ela for inválida!
+        print("Erro! A nota do Aluno vai de 0 até 10!!!")
+        # Imprima na tela "Erro! A nota do Aluno vai de ...
+            
+    while True: # Enquanto for verdadeiro.
+        segunda_nota_input = input("Digite a segunda nota do aluno: ").replace(",", ".")
+        # A variável segunda_nota recebe o valor da nota como um número decimal,
+        # digitado pelo usuário.
+        segunda_nota = float(segunda_nota_input)
+        # A variável segunda_nota recebe a variável segunda_nota_input
+        # convertida para um número decimal.
         if segunda_nota > 0 and segunda_nota < 10:
-            break
-        print("Erro! - A nota do aluno vai de 0 até 10!")
+        # Se a variável segunda_nota for maior que zero e menor que dez.
+            break #Sai do loop da segunda nota quando ela for inválida!
+        print("Erro! A nota do Aluno vai de 0 até 10!!!")
+        # Imprima na tela "Erro! A nota do...
 
-media_aluno = (primeira_nota + segunda_nota) / 2 # Processamento das médias das notas do aluno.
-
-if media_aluno > 7.0:# Se a variável for maior que 7, imprimir mensagem.
-    print("A nota do Aluno é:", "{}".format(media_aluno), "o Aluno está Aprovado!")
-elif media_aluno == 7.0:# Se a variável for igual a 7, imprimir mensagem.
-    print("A nota do Aluno é:", "{}".format(media_aluno), "o Aluno está de Recuperação!")
-else:# Senão, imprimir mensagem abaixo.
-    print("A nota do Aluno é:", "{}".format(media_aluno), "o Aluno está Reprovado!")
+media_aluno = (primeira_nota + segunda_nota) / 2 # A variável media_notas recebe a média, que é a variável primeira_nota mais
+# a variável segunda_nota dividido por dois.
+print("\nNúmero da matricula do Aluno: {matricula_aluno}")
+    # Imprima na tela e pule uma linha "Número da matrícula do Aluno: ...
     
+if media_aluno > 7.0: # Se a variável media_aluno for maior que 7,0.
+    print("A nota do Aluno é:", "{}".format(media_aluno), "o Aluno está Aprovado!")
+    # Imprima na tela " A nota do aluno é: ...
+    
+elif media_aluno == 7.0: # Então se a variável media_aluno for igual a 7,0.
+    print("A nota do Aluno é:", "{}".format(media_aluno), "o Aluno está de Recuperação!")
+    # Imprima na tela "A nota do Aluno é: ...
+else:# Senão.
+    print("A nota do Aluno é:", "{}".format(media_aluno), "o Aluno está Reprovado!")
+    # Imprima na tela "A nota do Aluno é: ...

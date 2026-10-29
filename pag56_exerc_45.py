@@ -4,12 +4,16 @@
 while True:
     numero_input = input("Digite um número: ") # A variável numero recebe um
     # número inteiro digitado pelo usuário.
-    try:
-        numero = int(numero_input)
-        print(f"Número aceito com sucesso!")
-        break
-    except ValueError:
-        print("Digite um número sem ponto ou vírgula!")
+    try: # Se o usuário digitar letras, pontos ou vírgulas o python gera um código
+        # de erro.
+        numero = int(numero_input) # A variável numero recebe a variável
+        # numero_input convertida para um número inteiro.
+        print(f"Número aceito com sucesso!") # Imprima na tela "Número aceito com
+        # sucesso!"
+        break # Sai do Loop!
+    except ValueError: # Se gerar um código de erro...
+        print("Digite um número sem ponto ou vírgula!") #Imprima na tela "Digite um
+        #número sem ponto ou vírgula!" 
               
 if numero % 2 == 0: # Se a variável numero for divisível por 2 e sempre sobrar
     # zero.

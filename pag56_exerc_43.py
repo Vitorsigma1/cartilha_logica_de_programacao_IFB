@@ -15,7 +15,7 @@ tempo_servico = float(input("Digite o tempo de serviço do funcionário: ").repl
 if tempo_servico >= 5: # Se a variável 'tempo_servico for menor ou igual a 5...
     aumento = salario * (25/100)# A variável 'aumento' recebe o salario vezes 25%
     # de aumento
-    novo_salario = salario + aumento# A variável 'novo_salario' recebe o salario mais
+    novo_salario = salario + aumento # A variável 'novo_salario' recebe o salario mais
     # o aumento!
     print(f"Seu novo salário é de R${novo_salario:.2f}")# Imprima na tela o valor do
     # novo salário.
