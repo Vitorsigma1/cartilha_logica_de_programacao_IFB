@@ -13,7 +13,7 @@ while True: # Enquanto for Verdadeiro
     # funcionário
 
     if matricula >= 1000 and matricula <= 2000:
-    # Se o número da matricula for maior ou igual a 1000 e a matricula for menor
+    # Se o número da matrícula for maior ou igual a 1000 e a matrícula for menor
     # ou igual a 2000
         print(f"O número da matrícula do funcionário foi aceita com sucesso! {matricula}")
         # Imprima na tela O número da matrícula do funcionário foi aceita...
@@ -28,7 +28,7 @@ salario = float(input("Digite o valor do salario do funcionário: R$ ").replace(
 if salario > 0 and salario <= 500:
 # Se o salario for maior que 0 e menor ou igual a 500
     gratificacao = salario * 0.15
-    # A variável gratificacao recebe a variavel salario vezes 15 por cento
+    # A variável gratificacao recebe a variável salario vezes 15 por cento
     
 elif salario > 500 and salario <= 1000:
 # Então Se a variável salario for maior que 500 e menor ou igual a 1000
